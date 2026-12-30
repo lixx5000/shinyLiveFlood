@@ -11,8 +11,11 @@ library(ggplot2)
 library(dplyr)
 
 
-
-wtsd_shp_lst <- st_read(dsn = ".\\data\\prj_shp\\", layer = "HUC8")
+# platform-independent loading shp file
+wtsd_shp_lst <- st_read(
+  file.path("data", "prj_shp", "HUC8.shp"),
+  quiet = TRUE
+)
 
 
 
