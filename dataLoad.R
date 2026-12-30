@@ -37,9 +37,9 @@ load_mnth_data <- function(DATA_FLD){
 }
 
 
-rcp45 <- load_mnth_data(DATA_FLD = ".\\data\\rcp45\\")
-rcp85 <- load_mnth_data(DATA_FLD = ".\\data\\rcp85\\")
-historical_q <- load_mnth_data(DATA_FLD = ".\\data\\historical\\")
+rcp45 <- load_mnth_data(DATA_FLD = "./data/rcp45/")
+rcp85 <- load_mnth_data(DATA_FLD = "./data/rcp85/")
+historical_q <- load_mnth_data(DATA_FLD = "./data/historical/")
 
 
 
